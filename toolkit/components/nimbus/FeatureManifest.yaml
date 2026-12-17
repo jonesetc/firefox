@@ -1788,6 +1788,25 @@ adsBackend:
       type: json
       description: JSON object of flag names and values to send to the ads backend
 
+adsClientStartup:
+  description: Flags to affect ads-client behavior at startup
+  owner: ads-client@mozilla.com
+  hasExposure: false
+  allowCoenrollment: true
+  variables:
+    booleanFlags:
+      type: json
+      description: JSON object of flag names and values to send to the ads-client at startup
+    integerFlags:
+      type: json
+      description: JSON object of flag names and values to send to the ads-client at startup
+    stringFlags:
+      type: json
+      description: JSON object of flag names and values to send to the ads-client at startup
+  schema:
+    uri: resource://nimbus/schemas/AdsClientStartupFeature.schema.json
+    path: toolkit/components/nimbus/schemas/AdsClientStartupFeature.schema.json
+
 newtabTrainhop:
   description: Experiment feature for the train-hopping newtab extension.
   owner: mconley@mozilla.com

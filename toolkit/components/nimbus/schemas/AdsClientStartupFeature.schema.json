@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "booleanFlags": {
+      "description": "The flags with boolean values to set",
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "integerFlags": {
+      "description": "The flags with integer values to set",
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      }
+    },
+    "stringFlags": {
+      "description": "The flags with string values to set",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
